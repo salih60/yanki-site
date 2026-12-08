@@ -25,7 +25,8 @@
 <h2>Hangi verilere erişir?</h2>
 <ul>
   <li><strong>Google Drive (drive.file izni):</strong> Yalnızca uygulamanın kendisinin oluşturduğu veya kullanıcının uygulamayla açtığı dosyalar (içerik takip tablosu, içerik önizleme dosyaları). Drive'daki diğer dosyalara erişmez.</li>
-  <li>İleride, yalnızca sahibin onayıyla: sahibin kendi YouTube kanalına ve Instagram hesabına onaylanmış içeriklerin yüklenmesi ve bu içeriklerin performans verilerinin okunması.</li>
+  <li><strong>YouTube API Hizmetleri</strong> (youtube.upload, youtube.readonly izinleri): Sahibin kendi YouTube kanalına, sahibin onayladığı videoların yüklenmesi ve kanal bilgisinin (kanal adı ve kimliği) okunması. Başka kanalların veya kullanıcıların verilerine erişilmez.</li>
+  <li>İleride, yalnızca sahibin onayıyla: sahibin Instagram hesabına onaylanmış içeriklerin yüklenmesi ve içeriklerin performans verilerinin okunması.</li>
 </ul>
 
 <h2>Veriler nasıl kullanılır ve saklanır?</h2>
@@ -37,6 +38,12 @@
   <li>Google API'lerinden alınan verilerin kullanımı, Sınırlı Kullanım (Limited Use) koşulları dahil olmak üzere <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Hizmetleri Kullanıcı Verileri Politikası</a>'na uygundur.</li>
 </ul>
 
+<h2>Veri saklama ve silme</h2>
+<ul>
+  <li>Uygulama çerez kullanmaz ve cihazlarda kullanıcıya ait bilgi depolamaz; yalnızca sahibin bilgisayarındaki anahtar zincirinde erişim anahtarı tutar.</li>
+  <li>Sahibin kendi yüklediği videoların kimliği ve bağlantısı, yayın kaydı olarak yalnızca sahibin kendi içerik tablosunda saklanır. Kanal bilgisi yalnızca bağlantıyı doğrulamak için okunur, saklanmaz.</li>
+  <li>Sahip, erişimi kaldırarak ve içerik tablosunu silerek tüm verileri istediği an silebilir. Silme talepleri için aşağıdaki iletişim adresi kullanılabilir; talepler 7 gün içinde yerine getirilir.</li>
+</ul>
 <h2>Erişimi geri alma</h2>
 <p>Uygulamanın erişimi her zaman <a href="https://myaccount.google.com/permissions">Google Hesabı → Üçüncü taraf erişimi</a> sayfasından kaldırılabilir. Erişim kaldırıldığında uygulamanın sakladığı anahtarlar geçersiz olur.</p>
 
@@ -48,9 +55,10 @@
 <h1 lang="en">YANKI Privacy Policy</h1>
 <p class="muted">Last updated: 8 December 2026</p>
 <p>The "YANKI" Google OAuth application is a personal content production and publishing tool used solely by the owner of the YANKI media brand for the owner's own accounts. It is not a public service and does not collect data from other users.</p>
-<p><strong>Data accessed:</strong> Google Drive files that the app itself creates or that the user opens with the app (drive.file scope) — a content tracking spreadsheet and content preview files. No other Drive files are accessed. In future, and only with the owner's approval: uploading approved content to the owner's own YouTube channel and Instagram account and reading that content's performance data.</p>
+<p><strong>Data accessed:</strong> Google Drive files that the app itself creates or that the user opens with the app (drive.file scope) — a content tracking spreadsheet and content preview files. No other Drive files are accessed. YouTube API Services (youtube.upload, youtube.readonly scopes): uploading videos approved by the owner to the owner's own YouTube channel and reading the channel's basic info (channel name and ID). No other channels' or users' data is accessed. In future, and only with the owner's approval: uploading approved content to the owner's Instagram account and reading its performance data.</p>
 <p><strong>Use and storage:</strong> Data is used only for planning, approving, producing and publishing content. Access tokens are stored only on the owner's computer in the operating system's encrypted keychain. Data is never sold, used for advertising, or shared with third parties. Use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 <p><strong>YouTube API Services:</strong> YANKI uses YouTube API Services. By using this app you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See also the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p><strong>Data retention and deletion:</strong> The app does not use cookies and does not store user information on devices other than an access token in the owner's own keychain. The IDs and links of videos the owner uploads are kept only in the owner's own content spreadsheet as a publishing record. Channel info is read only to confirm the connection and is not stored. All data can be deleted at any time by revoking access and deleting the spreadsheet. Deletion requests can be sent via the contact below and are fulfilled within 7 days.</p>
 <p><strong>Revoking access:</strong> Access can be removed at any time at <a href="https://myaccount.google.com/permissions">Google Account → Third-party access</a> (Google security settings: <a href="https://security.google.com/settings/security/permissions">security.google.com/settings/security/permissions</a>).</p>
 <p><strong>Contact:</strong> <a href="https://github.com/salih60">github.com/salih60</a></p>
 </main>
